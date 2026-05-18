@@ -4,7 +4,7 @@ public class SampleGit {
 	
 	private void gitSample() {
 		
-		System.out.println("dchghgcd");
+		System.out.println("irfan code added");
 	
 	}
 
